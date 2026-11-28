@@ -264,16 +264,16 @@ export function NailStudio({ artworks }: { artworks: GalleryArtwork[] }) {
               <p className="mt-3 text-espresso/75">For nail design enquiries, collaborations, salon opportunities, or more about my qualifications, please get in touch.</p>
               <dl className="mt-6 space-y-4 text-[0.98rem]">
                 {siteConfig.contact.email && (
-                  <div><dt className="label text-espresso/60">Email</dt><dd><a className="hover:underline" href={`mailto:${siteConfig.contact.email}`}>{siteConfig.contact.email}</a></dd></div>
+                  <div><dt className="label text-espresso/60">Email</dt><dd><a className="inline-flex min-h-11 items-center hover:underline" href={`mailto:${siteConfig.contact.email}`}>{siteConfig.contact.email}</a></dd></div>
                 )}
                 {siteConfig.contact.phone && (
-                  <div><dt className="label text-espresso/60">Phone</dt><dd><a className="hover:underline" href={`tel:${siteConfig.contact.phone.replace(/[^\d+]/g, "")}`}>{siteConfig.contact.phone}</a></dd></div>
+                  <div><dt className="label text-espresso/60">Phone</dt><dd><a className="inline-flex min-h-11 items-center hover:underline" href={`tel:${siteConfig.contact.phone.replace(/[^\d+]/g, "")}`}>{siteConfig.contact.phone}</a></dd></div>
                 )}
                 {siteConfig.contact.city && (
                   <div><dt className="label text-espresso/60">Location</dt><dd>{siteConfig.contact.city}, Canada &middot; {nailBrand.area}</dd></div>
                 )}
                 {siteConfig.nails.instagramUrl && (
-                  <div><dt className="label text-espresso/60">Instagram</dt><dd><a className="hover:underline" href={siteConfig.nails.instagramUrl} target="_blank" rel="noopener noreferrer">{siteConfig.nails.instagramHandle ?? "Instagram"}</a></dd></div>
+                  <div><dt className="label text-espresso/60">Instagram</dt><dd><a className="inline-flex min-h-11 items-center hover:underline" href={siteConfig.nails.instagramUrl} target="_blank" rel="noopener noreferrer">{siteConfig.nails.instagramHandle ?? "Instagram"}</a></dd></div>
                 )}
                 <div><dt className="label text-espresso/60">Website</dt><dd>furugh.com</dd></div>
               </dl>
@@ -433,11 +433,11 @@ function SignOff() {
         <p className="label mt-4 text-champagne">{nailBrand.descriptor}</p>
         <div className="mt-12 grid gap-10 border-t border-ivory/20 pt-8 md:grid-cols-3">
           <p className="font-editorial text-[1.8rem] italic leading-tight text-champagne">{nailBrand.closing}</p>
-          <nav aria-label="Nail artistry links" className="flex flex-col gap-2 text-sm">
-            <a href="#portfolio" className="min-h-8 hover:text-champagne">Portfolio</a>
-            <a href="#services" className="min-h-8 hover:text-champagne">Services</a>
-            <Link href="/nails/professional-profile/" className="min-h-8 hover:text-champagne">Professional opportunities</Link>
-            <a href="#inquire" className="min-h-8 hover:text-champagne">Contact</a>
+          <nav aria-label="Nail artistry links" className="flex flex-col text-sm">
+            <a href="#portfolio" className="inline-flex min-h-11 items-center hover:text-champagne">Portfolio</a>
+            <a href="#services" className="inline-flex min-h-11 items-center hover:text-champagne">Services</a>
+            <Link href="/nails/professional-profile/" className="inline-flex min-h-11 items-center hover:text-champagne">Professional opportunities</Link>
+            <a href="#inquire" className="inline-flex min-h-11 items-center hover:text-champagne">Contact</a>
           </nav>
           <p id="privacy" className="text-sm leading-relaxed text-ivory/70">
             <span className="label mb-2 block text-champagne">Privacy</span>

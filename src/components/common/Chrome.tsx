@@ -49,13 +49,13 @@ export function ContactSection({ id = "contact", title, intro, subject, initialM
             {email && (
               <div>
                 <dt className="label text-ink-soft">Email</dt>
-                <dd><a href={`mailto:${email}`} className="hover:underline">{email}</a></dd>
+                <dd><a href={`mailto:${email}`} className="inline-flex min-h-11 items-center hover:underline">{email}</a></dd>
               </div>
             )}
             {phone && (
               <div>
                 <dt className="label text-ink-soft">Phone</dt>
-                <dd><a href={`tel:${phone.replace(/[^\d+]/g, "")}`} className="hover:underline">{phone}</a></dd>
+                <dd><a href={`tel:${phone.replace(/[^\d+]/g, "")}`} className="inline-flex min-h-11 items-center hover:underline">{phone}</a></dd>
               </div>
             )}
             {city && (
@@ -79,11 +79,11 @@ export function Footer() {
     <footer data-stage="#f2ede4" data-fg="dark" className="border-t border-line px-5 text-ink py-10 pb-[max(2.5rem,env(safe-area-inset-bottom))] sm:px-8">
       <div className="mx-auto flex max-w-7xl flex-col gap-4 text-sm text-ink-soft sm:flex-row sm:items-center sm:justify-between">
         <p>&copy; {new Date().getFullYear()} Forough Mahmoudpour &middot; Vancouver, BC</p>
-        <nav aria-label="Footer" className="flex gap-6">
-          <Link href="/" className="hover:text-ink">Home</Link>
-          <Link href="/nails/" className="hover:text-ink">Nail artistry</Link>
-          <Link href="/decorative-painting/" className="hover:text-ink">Decorative painting</Link>
-          <Link href="/#prep" className="hover:text-ink">Prep cook</Link>
+        <nav aria-label="Footer" className="-my-2 flex flex-wrap gap-x-6">
+          <Link href="/" className="inline-flex min-h-11 items-center whitespace-nowrap hover:text-ink">Home</Link>
+          <Link href="/nails/" className="inline-flex min-h-11 items-center whitespace-nowrap hover:text-ink">Nail artistry</Link>
+          <Link href="/decorative-painting/" className="inline-flex min-h-11 items-center whitespace-nowrap hover:text-ink">Decorative painting</Link>
+          <Link href="/#prep" className="inline-flex min-h-11 items-center whitespace-nowrap hover:text-ink">Prep cook</Link>
         </nav>
       </div>
     </footer>

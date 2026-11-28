@@ -62,7 +62,7 @@ export function ProfessionalProfile({ artworks }: { artworks: GalleryArtwork[] }
                     <div key={k} className="border-b border-espresso/20 py-4">
                       <dt className="label text-espresso/60">{k}</dt>
                       <dd className="mt-1 font-medium">
-                        {k === "Email" ? <a className="hover:underline" href={`mailto:${val}`}>{val}</a> : k === "Phone" ? <a className="hover:underline" href={`tel:${String(val).replace(/[^\d+]/g, "")}`}>{val}</a> : val}
+                        {k === "Email" ? <a className="inline-flex min-h-11 items-center hover:underline" href={`mailto:${val}`}>{val}</a> : k === "Phone" ? <a className="inline-flex min-h-11 items-center hover:underline" href={`tel:${String(val).replace(/[^\d+]/g, "")}`}>{val}</a> : val}
                       </dd>
                     </div>
                   ))}

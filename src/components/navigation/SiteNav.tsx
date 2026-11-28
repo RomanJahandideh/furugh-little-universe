@@ -17,6 +17,12 @@ export function SiteNav() {
   const current = PATHS.find((p) => pathname.startsWith(`/${p.key}`))?.key ?? null;
   const contactHref = current === "nails" ? "#inquire" : "#contact";
   const [open, setOpen] = useState(false);
+  // Close the phone menu whenever the page changes.
+  const [seenPath, setSeenPath] = useState(pathname);
+  if (seenPath !== pathname) {
+    setSeenPath(pathname);
+    setOpen(false);
+  }
   const [solid, setSolid] = useState(false);
 
   useEffect(() => {

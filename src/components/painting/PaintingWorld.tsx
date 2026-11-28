@@ -37,7 +37,7 @@ export function PaintingWorld({ paintings }: { paintings: PaintingPhoto[] }) {
     <main id="main" className="overflow-x-clip">
       {/* ---------- Opening: giant title, Forough at work ---------- */}
       <Stage tone="oxblood" aria-labelledby="painting-title" className="relative overflow-hidden">
-        <span aria-hidden className="font-black pointer-events-none absolute -right-[4vw] top-[34svh] select-none text-[42vw] text-gold/90 md:top-[8svh] md:text-[26vw]">
+        <span aria-hidden className="font-black pointer-events-none absolute -right-[4vw] top-[34svh] hidden sm:block select-none text-[42vw] text-gold/90 md:top-[8svh] md:text-[26vw]">
           01
         </span>
         <div className="relative mx-auto max-w-7xl px-5 pb-20 pt-[calc(var(--nav-h)+env(safe-area-inset-top)+2.5rem)] sm:px-8 sm:pb-28 md:pt-[calc(var(--nav-h)+4rem)]">
